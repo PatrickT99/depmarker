@@ -1,0 +1,49 @@
+[project]
+name = "depmarker"
+version = "0.1.0"
+description = "Predicting cancer gene dependencies from tumour omics, and checking which ones come with a biomarker"
+readme = "README.md"
+authors = [
+    { name = "Patrick Tembo", email = "Patrickdtembo20@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "joblib>=1.6.0",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "pyyaml>=6.0.5",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.17.1",
+    "torch>=2.16.0",
+    "tqdm>=4.70.2",
+]
+license = "MIT"
+
+[project.optional-dependencies]
+app = [
+    "streamlit>=1.68.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]

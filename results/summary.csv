@@ -1,0 +1,15 @@
+scheme,model,n_genes,median_r,mean_r,median_r_within,n_r_ge_0.2,n_r_ge_0.4,n_r_ge_0.6
+random,lineage_mean,2371,0.1609,0.1786,-0.2800,834,109,9
+random,ridge,2371,0.2879,0.2933,0.1971,1769,452,38
+random,mlp,2371,0.2258,0.2419,0.1349,1408,211,16
+random,gbm,2371,0.2583,0.2724,0.1700,1591,356,64
+random,gbm_expression,2371,0.2488,0.2632,0.1565,1503,335,62
+random,gbm_mutation,2371,0.0634,0.0730,0.0285,119,18,4
+random,gbm_copy_number,2371,0.0853,0.0930,0.0557,152,7,1
+lineage,lineage_mean,2371,-0.1133,-0.1229,0.0000,0,0,0
+lineage,ridge,2371,0.2233,0.2324,0.1841,1371,183,11
+lineage,mlp,2371,0.1394,0.1568,0.1126,736,65,1
+lineage,gbm,2371,0.1949,0.2131,0.1496,1143,193,36
+lineage,gbm_expression,2371,0.1831,0.2033,0.1362,1060,182,29
+lineage,gbm_mutation,2371,0.0267,0.0321,0.0280,46,12,4
+lineage,gbm_copy_number,2371,0.0536,0.0623,0.0504,86,6,1

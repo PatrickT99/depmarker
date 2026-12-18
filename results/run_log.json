@@ -1,0 +1,239 @@
+{
+  "n_lines": 1091,
+  "n_features": 35602,
+  "n_targets": 2371,
+  "random": {
+    "folds": [
+      {
+        "n_train": 872,
+        "n_test": 219,
+        "test_lineages": [
+          "Biliary Tract",
+          "Bladder/Urinary Tract",
+          "Bone",
+          "Bowel",
+          "Breast",
+          "CNS/Brain",
+          "Cervix",
+          "Esophagus/Stomach",
+          "Eye",
+          "Head and Neck",
+          "Kidney",
+          "Liver",
+          "Lung",
+          "Lymphoid",
+          "Myeloid",
+          "Other",
+          "Ovary/Fallopian Tube",
+          "Pancreas",
+          "Peripheral Nervous System",
+          "Pleura",
+          "Skin",
+          "Soft Tissue",
+          "Thyroid",
+          "Uterus"
+        ],
+        "ridge_median_alpha": 100000.0,
+        "mlp_epochs": 88
+      },
+      {
+        "n_train": 873,
+        "n_test": 218,
+        "test_lineages": [
+          "Biliary Tract",
+          "Bladder/Urinary Tract",
+          "Bone",
+          "Bowel",
+          "Breast",
+          "CNS/Brain",
+          "Cervix",
+          "Esophagus/Stomach",
+          "Eye",
+          "Head and Neck",
+          "Kidney",
+          "Liver",
+          "Lung",
+          "Lymphoid",
+          "Myeloid",
+          "Other",
+          "Ovary/Fallopian Tube",
+          "Pancreas",
+          "Peripheral Nervous System",
+          "Pleura",
+          "Skin",
+          "Soft Tissue",
+          "Thyroid",
+          "Uterus"
+        ],
+        "ridge_median_alpha": 100000.0,
+        "mlp_epochs": 102
+      },
+      {
+        "n_train": 873,
+        "n_test": 218,
+        "test_lineages": [
+          "Biliary Tract",
+          "Bladder/Urinary Tract",
+          "Bone",
+          "Bowel",
+          "Breast",
+          "CNS/Brain",
+          "Cervix",
+          "Esophagus/Stomach",
+          "Eye",
+          "Head and Neck",
+          "Kidney",
+          "Liver",
+          "Lung",
+          "Lymphoid",
+          "Myeloid",
+          "Other",
+          "Ovary/Fallopian Tube",
+          "Pancreas",
+          "Peripheral Nervous System",
+          "Pleura",
+          "Skin",
+          "Soft Tissue",
+          "Thyroid",
+          "Uterus"
+        ],
+        "ridge_median_alpha": 100000.0,
+        "mlp_epochs": 141
+      },
+      {
+        "n_train": 873,
+        "n_test": 218,
+        "test_lineages": [
+          "Biliary Tract",
+          "Bladder/Urinary Tract",
+          "Bone",
+          "Bowel",
+          "Breast",
+          "CNS/Brain",
+          "Cervix",
+          "Esophagus/Stomach",
+          "Eye",
+          "Head and Neck",
+          "Kidney",
+          "Liver",
+          "Lung",
+          "Lymphoid",
+          "Myeloid",
+          "Other",
+          "Ovary/Fallopian Tube",
+          "Pancreas",
+          "Peripheral Nervous System",
+          "Pleura",
+          "Skin",
+          "Soft Tissue",
+          "Thyroid",
+          "Uterus"
+        ],
+        "ridge_median_alpha": 100000.0,
+        "mlp_epochs": 85
+      },
+      {
+        "n_train": 873,
+        "n_test": 218,
+        "test_lineages": [
+          "Biliary Tract",
+          "Bladder/Urinary Tract",
+          "Bone",
+          "Bowel",
+          "Breast",
+          "CNS/Brain",
+          "Cervix",
+          "Esophagus/Stomach",
+          "Eye",
+          "Head and Neck",
+          "Kidney",
+          "Liver",
+          "Lung",
+          "Lymphoid",
+          "Myeloid",
+          "Other",
+          "Ovary/Fallopian Tube",
+          "Pancreas",
+          "Peripheral Nervous System",
+          "Pleura",
+          "Skin",
+          "Soft Tissue",
+          "Thyroid",
+          "Uterus"
+        ],
+        "ridge_median_alpha": 100000.0,
+        "mlp_epochs": 113
+      }
+    ],
+    "seconds": 2886
+  },
+  "lineage": {
+    "folds": [
+      {
+        "n_train": 872,
+        "n_test": 219,
+        "test_lineages": [
+          "Biliary Tract",
+          "Lung",
+          "Other",
+          "Soft Tissue"
+        ],
+        "ridge_median_alpha": 100000.0,
+        "mlp_epochs": 95
+      },
+      {
+        "n_train": 870,
+        "n_test": 221,
+        "test_lineages": [
+          "Bone",
+          "Breast",
+          "Liver",
+          "Lymphoid",
+          "Pleura"
+        ],
+        "ridge_median_alpha": 100000.0,
+        "mlp_epochs": 121
+      },
+      {
+        "n_train": 875,
+        "n_test": 216,
+        "test_lineages": [
+          "CNS/Brain",
+          "Kidney",
+          "Ovary/Fallopian Tube",
+          "Peripheral Nervous System",
+          "Thyroid"
+        ],
+        "ridge_median_alpha": 100000.0,
+        "mlp_epochs": 89
+      },
+      {
+        "n_train": 876,
+        "n_test": 215,
+        "test_lineages": [
+          "Bladder/Urinary Tract",
+          "Bowel",
+          "Eye",
+          "Myeloid",
+          "Skin"
+        ],
+        "ridge_median_alpha": 100000.0,
+        "mlp_epochs": 60
+      },
+      {
+        "n_train": 871,
+        "n_test": 220,
+        "test_lineages": [
+          "Cervix",
+          "Esophagus/Stomach",
+          "Head and Neck",
+          "Pancreas",
+          "Uterus"
+        ],
+        "ridge_median_alpha": 100000.0,
+        "mlp_epochs": 108
+      }
+    ],
+    "seconds": 3077
+  }
+}

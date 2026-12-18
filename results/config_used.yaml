@@ -1,0 +1,62 @@
+# Everything the benchmark depends on. scripts/run_benchmark.py copies this file to
+# results/config_used.yaml next to the numbers it produced.
+
+seed: 0
+n_folds: 5
+n_jobs: 10
+
+targets:
+  # Chronos gene effect: 0 = knockout does nothing, -1 = typical for a common-essential gene
+  dependency_threshold: -0.5
+  # a target must be a dependency in at least this many lines, and not one in at least this many
+  min_dependent_lines: 20
+  min_independent_lines: 100
+
+features:
+  expression_min_std: 0.5      # log2(TPM+1) units
+  damaging_min_lines: 10
+  hotspot_min_lines: 5
+  copy_number_min_std: 0.1
+
+lineage:
+  min_lines: 10                # smaller lineages are pooled into "Other"
+
+# features kept per target for the tree model, by |correlation| within the training fold
+shortlist:
+  expression: 100
+  mutation: 30
+  copy_number: 30
+
+ridge:
+  alphas: [100, 300, 1000, 3000, 10000, 30000, 100000, 300000]
+
+gbm:
+  n_estimators: 200
+  learning_rate: 0.05
+  num_leaves: 8
+  min_child_samples: 10
+  subsample: 0.8
+  subsample_freq: 1
+  colsample_bytree: 0.5
+  reg_lambda: 1.0
+  n_jobs: 1
+  verbose: -1
+
+mlp:
+  hidden: [512, 256]
+  input_dropout: 0.5
+  dropout: 0.3
+  # 0.001 collapsed to a constant prediction on ~35,000 input features. 0.0001 was chosen
+  # over 0.0003 and 0.00003 on the internal validation slice of one training fold.
+  lr: 0.0001
+  weight_decay: 0.01
+  batch_size: 64
+  max_epochs: 200
+  patience: 15
+  val_fraction: 0.1
+
+# what counts as a target with a usable biomarker in results/candidates.csv
+report:
+  min_r: 0.4                   # tree model, lineage held out
+  max_q: 0.05                  # in both split schemes
+  min_cv_support: 0.8          # top feature is in the top five of this share of the CV fits
